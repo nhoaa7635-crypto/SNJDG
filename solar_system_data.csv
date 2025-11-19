@@ -1,0 +1,16 @@
+Name,Parent,RealAU,RealRadius_km,eccentricity,MassKG,i,Omega,omega,M0,Texture
+Sun,NULL,0.0,696340,0.0,1.989e30,0.0,0.0,0.0,0.0,sun/sun_albedo_2k.jpg
+Mercury,Sun,0.387,2439.7,0.2056,3.3011e23,7.005,48.331,29.124,174.796,mercury/2k_mercury.jpg
+Venus,Sun,0.723,6051.8,0.0068,4.8675e24,3.394,76.680,54.884,50.416,venus/venus_albedo_2k.jpg
+Earth,Sun,1.000,6371.0,0.0167,5.972e24,0.000,348.739,114.208,358.617,earth/earth_albedo_2k.jpg
+Mars,Sun,1.524,3389.5,0.0934,6.4171e23,1.850,49.562,286.502,19.412,mars/mars_albedo_2k.jpg
+Jupiter,Sun,5.204,69911,0.0489,1.8982e27,1.303,100.464,273.867,20.020,jupiter/jupiter_albedo_2k.jpg
+Saturn,Sun,9.583,58232,0.0565,5.6834e26,2.485,113.665,339.392,317.020,saturn/saturn_albedo_2k.jpg
+Uranus,Sun,19.191,25362,0.046,8.6810e25,0.773,74.006,96.999,142.239,uranus/uranusr_albedo_2k.jpg
+Neptune,Sun,30.07,24622,0.009,1.02413e26,1.770,131.784,276.336,256.228,neptune/neptuner_albedo_2k.jpg
+Moon,Earth,0.00257,1737.4,0.0549,7.342e22,5.145,125.08,318.15,135.27,NULL
+Io,Jupiter,0.00282,1821.6,0.0041,8.9319e22,0.05,43.9,84.0,314.6,NULL
+Europa,Jupiter,0.00448,1560.8,0.0094,4.8e22,0.47,83.6,128.3,17.8,NULL
+Ganymede,Jupiter,0.00716,2634.1,0.0013,1.4819e23,0.20,56.2,197.8,196.4,NULL
+Callisto,Jupiter,0.0126,2410.3,0.0074,1.0759e23,0.21,23.8,108.2,35.7,NULL
+Titan,Saturn,0.00817,2574.7,0.0288,1.3452e23,0.33,12.2,189.5,290.7,NULL
